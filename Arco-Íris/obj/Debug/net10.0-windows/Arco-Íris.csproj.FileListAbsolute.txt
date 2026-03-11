@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arco-Íris\bin\Debug\net10.0-windows\Arco-Íris.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arco-Íris\bin\Debug\net10.0-windows\Arco-Íris.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arco-Íris\bin\Debug\net10.0-windows\Arco-Íris.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arco-Íris\bin\Debug\net10.0-windows\Arco-Íris.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arco-Íris\bin\Debug\net10.0-windows\Arco-Íris.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arco-Íris\obj\Debug\net10.0-windows\Arco-Íris.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arco-Íris\obj\Debug\net10.0-windows\Arco-Íris.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arco-Íris\obj\Debug\net10.0-windows\Arco-Íris.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arco-Íris\obj\Debug\net10.0-windows\Arco-Íris.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arco-Íris\obj\Debug\net10.0-windows\Arco-Íris.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arco-Íris\obj\Debug\net10.0-windows\refint\Arco-Íris.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arco-Íris\obj\Debug\net10.0-windows\Arco-Íris.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arco-Íris\obj\Debug\net10.0-windows\Arco-Íris.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arco-Íris\obj\Debug\net10.0-windows\ref\Arco-Íris.dll

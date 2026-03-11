@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Arco-Íris/1.0.0": {
+        "runtime": {
+          "Arco-Íris.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Arco-Íris/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
